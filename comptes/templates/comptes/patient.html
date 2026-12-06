@@ -63,7 +63,7 @@
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 19 6v5c0 4.4-2.8 7.8-7 10-4.2-2.2-7-5.6-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
                     Espace sécurisé
                 </span>
-                <input type="text" placeholder="Rechercher...">
+                
                 <span class="nh-patient__avatar nh-patient__avatar--top">
                     {% if user.photo %}<img src="{{ user.photo.url }}" alt="Photo de {{ user.get_full_name|default:user.username }}">
                     {% else %}{{ user.first_name|first|upper }}{{ user.last_name|first|upper }}{% endif %}
@@ -196,7 +196,7 @@
 
             <footer class="nh-patient__footer">
                 <span>NovaHospito · Espace sécurisé</span>
-                <span>Prototype de démonstration · Données de votre compte</span>
+                <span>votre santé simplement connectée</span>
             </footer>
         </main>
     </div>

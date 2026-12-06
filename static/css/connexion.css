@@ -677,3 +677,10 @@
         font-size: 27px;
     }
 }
+
+/* Lien de création de compte : sans soulignement */
+a[href*="inscription"],
+a[href*="inscription"]:hover,
+a[href*="inscription"]:focus {
+    text-decoration: none !important;
+}

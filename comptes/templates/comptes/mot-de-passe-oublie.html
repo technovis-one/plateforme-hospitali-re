@@ -7,7 +7,7 @@
     <div class="nh-email-verification__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></div>
     <p class="nh-email-verification__eyebrow">RÉCUPÉRATION DU COMPTE</p>
     <h1 id="nh-reset-title">Mot de passe oublié ?</h1>
-    <p>Saisissez l’adresse e-mail associée à votre compte actif. Si un compte peut recevoir le message, un lien sécurisé vous sera envoyé.</p>
+    <p>Saisissez l’adresse e-mail utilisée pour votre compte. Si elle correspond à un compte actif, vous recevrez un lien personnel pour choisir un nouveau mot de passe. Cette demande ne modifie pas immédiatement votre mot de passe.</p>
     {% if messages %}<div class="nh-email-verification__messages" aria-live="polite">{% for message in messages %}<p class="nh-email-verification__error" role="alert">{{ message }}</p>{% endfor %}</div>{% endif %}
     <form method="post" class="nh-email-verification__form">
         {% csrf_token %}
